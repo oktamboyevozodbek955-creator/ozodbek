@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+}
+
+.start{
+    width: 200px;
+    height: 50px;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+    background-color: green;
+}
+
+.stop{
+    width: 200px;
+    height: 50px;
+    font-size: 25px;
+    font-weight: 600;
+    color: white;
+    background-color: red;
+}
+h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.box{
+    width: 500px;
+    height: 500px;
+    border: 1px solid black;
+    margin-bottom: 20px;
+}
